@@ -5,7 +5,7 @@ Bangladesh: assessing community, interviewer and reporting explanations in the 2
 (submitted to the *Journal of Nutritional Science*). Authors: Md Foysal Ahmed, Nabil Ahmed Uthso and
 Hossein Moradi Rekabdarkolaee. Licence: MIT for the code (`LICENSE`); CC BY 4.0 for the aggregate outputs and documentation.
 Cite as: Ahmed MF, Uthso NA, Moradi Rekabdarkolaee H (2026) Code and data for "Maternal depressive and anxiety
-symptoms and infant and young child feeding in Bangladesh". Zenodo (DOI on the repository page) and https://github.com/mdfoysalahmed1086-hue/BDHS2022_JNS_code
+symptoms and infant and young child feeding in Bangladesh". Zenodo. https://doi.org/10.5281/zenodo.25342144 (code: https://github.com/mdfoysalahmed1086-hue/BDHS2022_JNS_code)
 
 The archive contains every notebook from the raw DHS files to the last number in the paper, the inputs that may be
 shared, the aggregate outputs of a complete reference run, and the printed values of the paper for checking a rerun.
