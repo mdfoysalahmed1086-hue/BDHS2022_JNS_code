@@ -1,0 +1,15 @@
+{
+ "B": 500,
+ "seed": 20261208,
+ "pairs": [
+  "ebf|phq5",
+  "mmf|gad5",
+  "mmf|phq5",
+  "swb|phq5",
+  "swb|gad5",
+  "zvf|phq5",
+  "mdd_5of8|phq5",
+  "eff|phq5"
+ ],
+ "max_abs_diff_vs_tableS7": 2.4980018054066022e-14
+}

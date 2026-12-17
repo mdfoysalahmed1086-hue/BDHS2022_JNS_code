@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\caption{Prediction is not estimation: ridge logistic models for MDD with the primary covariates, residence, interview period and district indicators. Held-out survey-weighted log loss and Brier score (lower is better) from five folds of whole clusters balanced within strata, with the penalty tuned by inner cross-validation in each training fold. Contrast: average change in predicted MDD prevalence (pp) when every held-out child's maternal PHQ-9 is set to 5 rather than 0. ``Unpenalized'' rescales the PHQ-9 column so that its coefficient is effectively not shrunk. Intervals: 200 PSU bootstrap draws (whole clusters resampled within strata), each refitting every fold model at its tuned penalty. Differences from the PHQ-free model (95\% interval): log loss $-$0.0004 ($-$0.0035 to 0.0047) penalized and $-$0.0012 ($-$0.0064 to 0.0024) unpenalized; Brier $-$0.0004 ($-$0.0018 to 0.0014) and $-$0.0005 ($-$0.0029 to 0.0010). Unpenalized minus penalized contrast: 1.63 (0.56 to 3.03) pp.}
+\label{tab:ridge}
+\centering\scriptsize
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Model & Log loss & Brier & Contrast, pp (95\% interval)\\
+\midrule
+No-information (weighted prevalence) & 0.6616 & 0.2344 & -- \\
+Ridge, no PHQ & 0.6262 & 0.2178 & -- \\
+Ridge, PHQ penalized & 0.6259 & 0.2174 & 2.50 (0.83 to 4.25) \\
+Ridge, PHQ unpenalized & 0.6250 & 0.2173 & 4.14 (1.38 to 7.30) \\
+Design-based logistic, same covariates, unpenalized (in-sample reference) & -- & -- & 4.78 \\
+\bottomrule
+\end{tabular}
+\end{table}

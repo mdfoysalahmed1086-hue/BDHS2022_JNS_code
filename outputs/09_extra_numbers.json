@@ -1,0 +1,272 @@
+{
+ "flow": {
+  "0-5": {
+   "living children": 8508,
+   "aged 0-5 m": 915,
+   "youngest, living with mother": 905,
+   "both symptom scores": 902,
+   "complete covariates (currently married)": 901,
+   "partner education known": 899,
+   "clusters": 487
+  },
+  "6-23": {
+   "living children": 8508,
+   "aged 6-23 m": 2619,
+   "youngest, living with mother": 2552,
+   "both symptom scores": 2543,
+   "complete covariates (currently married)": 2520,
+   "partner education known": 2516,
+   "clusters": 661
+  },
+  "12-23": {
+   "living children": 8508,
+   "aged 12-23 m": 1636,
+   "youngest, living with mother": 1584,
+   "both symptom scores": 1576,
+   "complete covariates (currently married)": 1557,
+   "partner education known": 1554,
+   "clusters": 611
+  },
+  "0-23": {
+   "living children": 8508,
+   "aged 0-23 m": 3534,
+   "youngest, living with mother": 3457,
+   "both symptom scores": 3445,
+   "complete covariates (currently married)": 3421,
+   "partner education known": 3415,
+   "clusters": 668
+  }
+ },
+ "under5_records": 8784,
+ "mde": [
+  {
+   "indicator": "Exclusive breastfeeding, 0\u20135 m",
+   "score": "PHQ-9",
+   "n": 899,
+   "se_log": 0.123,
+   "MDE_OR_down": 0.708,
+   "MDE_OR_up": 1.412
+  },
+  {
+   "indicator": "Exclusive breastfeeding, 0\u20135 m",
+   "score": "GAD-7",
+   "n": 899,
+   "se_log": 0.166,
+   "MDE_OR_down": 0.628,
+   "MDE_OR_up": 1.592
+  },
+  {
+   "indicator": "Mixed milk feeding, 0\u20135 m",
+   "score": "PHQ-9",
+   "n": 899,
+   "se_log": 0.156,
+   "MDE_OR_down": 0.646,
+   "MDE_OR_up": 1.549
+  },
+  {
+   "indicator": "Mixed milk feeding, 0\u20135 m",
+   "score": "GAD-7",
+   "n": 899,
+   "se_log": 0.182,
+   "MDE_OR_down": 0.6,
+   "MDE_OR_up": 1.666
+  },
+  {
+   "indicator": "Continued breastfeeding, 12\u201323 m",
+   "score": "PHQ-9",
+   "n": 1554,
+   "se_log": 0.128,
+   "MDE_OR_down": 0.699,
+   "MDE_OR_up": 1.43
+  },
+  {
+   "indicator": "Continued breastfeeding, 12\u201323 m",
+   "score": "GAD-7",
+   "n": 1554,
+   "se_log": 0.152,
+   "MDE_OR_down": 0.653,
+   "MDE_OR_up": 1.53
+  },
+  {
+   "indicator": "Minimum dietary diversity",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.077,
+   "MDE_OR_down": 0.806,
+   "MDE_OR_up": 1.24
+  },
+  {
+   "indicator": "Minimum dietary diversity",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.084,
+   "MDE_OR_down": 0.79,
+   "MDE_OR_up": 1.266
+  },
+  {
+   "indicator": "Minimum meal frequency",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.08,
+   "MDE_OR_down": 0.8,
+   "MDE_OR_up": 1.25
+  },
+  {
+   "indicator": "Minimum meal frequency",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.087,
+   "MDE_OR_down": 0.785,
+   "MDE_OR_up": 1.274
+  },
+  {
+   "indicator": "Minimum acceptable diet",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.082,
+   "MDE_OR_down": 0.794,
+   "MDE_OR_up": 1.259
+  },
+  {
+   "indicator": "Minimum acceptable diet",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.087,
+   "MDE_OR_down": 0.785,
+   "MDE_OR_up": 1.275
+  },
+  {
+   "indicator": "Egg and/or flesh food",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.079,
+   "MDE_OR_down": 0.801,
+   "MDE_OR_up": 1.249
+  },
+  {
+   "indicator": "Egg and/or flesh food",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.09,
+   "MDE_OR_down": 0.776,
+   "MDE_OR_up": 1.288
+  },
+  {
+   "indicator": "Sweet beverage",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.072,
+   "MDE_OR_down": 0.817,
+   "MDE_OR_up": 1.224
+  },
+  {
+   "indicator": "Sweet beverage",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.085,
+   "MDE_OR_down": 0.789,
+   "MDE_OR_up": 1.268
+  },
+  {
+   "indicator": "Unhealthy food",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.072,
+   "MDE_OR_down": 0.816,
+   "MDE_OR_up": 1.225
+  },
+  {
+   "indicator": "Unhealthy food",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.077,
+   "MDE_OR_down": 0.807,
+   "MDE_OR_up": 1.239
+  },
+  {
+   "indicator": "Zero vegetable or fruit",
+   "score": "PHQ-9",
+   "n": 2516,
+   "se_log": 0.071,
+   "MDE_OR_down": 0.82,
+   "MDE_OR_up": 1.219
+  },
+  {
+   "indicator": "Zero vegetable or fruit",
+   "score": "GAD-7",
+   "n": 2516,
+   "se_log": 0.075,
+   "MDE_OR_down": 0.81,
+   "MDE_OR_up": 1.235
+  },
+  {
+   "indicator": "Bottle feeding, 0\u201323 m",
+   "score": "PHQ-9",
+   "n": 3415,
+   "se_log": 0.074,
+   "MDE_OR_down": 0.813,
+   "MDE_OR_up": 1.231
+  },
+  {
+   "indicator": "Bottle feeding, 0\u201323 m",
+   "score": "GAD-7",
+   "n": 3415,
+   "se_log": 0.084,
+   "MDE_OR_down": 0.791,
+   "MDE_OR_up": 1.264
+  }
+ ],
+ "interviewer": {
+  "n_interviewers": 102,
+  "women_per_interviewer_median": 202.0,
+  "share_ci_excluding_zero": 0.7647058823529411,
+  "n_prior_dhs": 16
+ },
+ "sae": {
+  "diagnostics": {
+   "max_rhat": 1.0054969084955163,
+   "min_ess_bulk": 534.8009121788799
+  },
+  "national_pct": 37.51261901835813,
+  "direct_range": [
+   0.0,
+   63.52561947258815
+  ],
+  "sae_range": [
+   26.258677055163517,
+   53.01440919114068
+  ],
+  "n_p_below_ge_0.9": 5,
+  "n_p_above_ge_0.9": 9,
+  "below_090": [
+   "Cox'S Bazar",
+   "Feni",
+   "Habiganj",
+   "Sunamganj",
+   "Sylhet"
+  ],
+  "above_090": [
+   "Bogra",
+   "Dhaka",
+   "Jessore",
+   "Jhenaidah",
+   "Khulna",
+   "Kushtia",
+   "Mymensingh",
+   "Netrakona",
+   "Satkhira"
+  ],
+  "bandarban": {
+   "district": "Bandarban",
+   "district_code": 3,
+   "n": 1,
+   "clusters": 1,
+   "direct": 0.0,
+   "sae": 28.704,
+   "sae_lo": 15.927,
+   "sae_hi": 44.584,
+   "sae_sd": 7.256,
+   "p_below_national": 0.882
+  }
+ }
+}

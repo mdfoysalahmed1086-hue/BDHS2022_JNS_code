@@ -1,0 +1,11 @@
+{
+ "B": 300,
+ "seed": 20261209,
+ "proxies": {
+  "P0": "original (outcome-specific)",
+  "P1": "no sweet/sweetenable drinks",
+  "P2": "no sweet drinks, sweets or snacks",
+  "P3": "wife-beating justification items (yes)",
+  "P4": "child illness symptoms reported"
+ }
+}

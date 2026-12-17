@@ -1,0 +1,40 @@
+\begin{table}[ht]
+\caption{Calibrated simulation of the design ladder: 1{,}000 replications per scenario. Estimates are percentage points per 5 points of the recorded score; truth is the effect of the underlying symptom score. Coverage of nominal 95\% intervals. Parameter values in Appendix~\ref{app:simulation}.}
+\label{tab:simulation}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Scenario & Rung & Truth & Mean est. & Bias & Emp. SD & Mean SE & Coverage & RMSE\\
+\midrule
+1 No artefact (null) & Pooled & 0.0 & 0.02 & 0.02 & 1.52 & 1.48 & 0.935 & 1.52 \\
+ & Within cluster & 0.0 & 0.04 & 0.04 & 1.88 & 1.84 & 0.930 & 1.88 \\
+ & Within cluster and interviewer & 0.0 & 0.05 & 0.05 & 2.03 & 1.95 & 0.934 & 2.03 \\
+ & + reporting proxy & 0.0 & 0.05 & 0.05 & 2.03 & 1.95 & 0.934 & 2.03 \\
+\addlinespace
+2 Community confounding (null) & Pooled & 0.0 & $-$1.72 & $-$1.72 & 1.50 & 1.49 & 0.794 & 2.28 \\
+ & Within cluster & 0.0 & 0.02 & 0.02 & 1.88 & 1.82 & 0.942 & 1.88 \\
+ & Within cluster and interviewer & 0.0 & 0.07 & 0.07 & 2.05 & 1.93 & 0.934 & 2.05 \\
+ & + reporting proxy & 0.0 & 0.07 & 0.07 & 2.05 & 1.93 & 0.931 & 2.05 \\
+\addlinespace
+3 Interviewer artefact (null) & Pooled & 0.0 & $-$1.90 & $-$1.90 & 1.57 & 1.48 & 0.732 & 2.47 \\
+ & Within cluster & 0.0 & $-$1.74 & $-$1.74 & 1.89 & 1.83 & 0.834 & 2.57 \\
+ & Within cluster and interviewer & 0.0 & 0.03 & 0.03 & 1.96 & 1.93 & 0.949 & 1.96 \\
+ & + reporting proxy & 0.0 & 0.03 & 0.03 & 1.96 & 1.93 & 0.950 & 1.96 \\
+\addlinespace
+4 Respondent reporting style (null) & Pooled & 0.0 & 1.88 & 1.88 & 1.50 & 1.48 & 0.739 & 2.40 \\
+ & Within cluster & 0.0 & 2.17 & 2.17 & 1.90 & 1.84 & 0.779 & 2.88 \\
+ & Within cluster and interviewer & 0.0 & 2.43 & 2.43 & 2.03 & 1.95 & 0.739 & 3.17 \\
+ & + reporting proxy & 0.0 & 1.31 & 1.31 & 2.11 & 2.00 & 0.885 & 2.48 \\
+\addlinespace
+5 True effect, no artefact & Pooled & $-$5.0 & $-$4.36 & 0.64 & 1.45 & 1.47 & 0.929 & 1.58 \\
+ & Within cluster & $-$5.0 & $-$4.35 & 0.65 & 1.88 & 1.83 & 0.922 & 1.99 \\
+ & Within cluster and interviewer & $-$5.0 & $-$4.91 & 0.09 & 2.05 & 1.94 & 0.939 & 2.05 \\
+ & + reporting proxy & $-$5.0 & $-$4.91 & 0.09 & 2.05 & 1.94 & 0.939 & 2.06 \\
+\addlinespace
+6 True effect and all artefacts & Pooled & $-$5.0 & $-$5.61 & $-$0.61 & 1.48 & 1.47 & 0.926 & 1.60 \\
+ & Within cluster & $-$5.0 & $-$3.44 & 1.56 & 1.84 & 1.81 & 0.861 & 2.41 \\
+ & Within cluster and interviewer & $-$5.0 & $-$1.95 & 3.05 & 1.94 & 1.91 & 0.645 & 3.61 \\
+ & + reporting proxy & $-$5.0 & $-$3.35 & 1.65 & 2.03 & 1.97 & 0.867 & 2.61 \\
+\bottomrule
+\end{tabular}
+\end{table}

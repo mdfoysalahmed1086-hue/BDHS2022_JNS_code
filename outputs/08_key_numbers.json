@@ -1,0 +1,50 @@
+{
+ "corr_phq_gad_623": 0.7005885653786105,
+ "ladder_informative": {
+  "psu_with_2plus_6_23": 592,
+  "psu_interviewer_cells_2plus_6_23": 592,
+  "children_in_those_cells": 1353
+ },
+ "interviewer": {
+  "phq": {
+   "women": 19930,
+   "clusters": 674,
+   "interviewers": 102,
+   "R2_cluster": 0.14701775077452794,
+   "R2_cluster_interviewer": 0.26042503803940054,
+   "share_within_cluster_SS": 0.1329538655321949,
+   "F": 35.85565272505263,
+   "df1": 82,
+   "df2": 19174,
+   "dev_min": -2.6295960503333213,
+   "dev_max": 5.31483638811783,
+   "zero_min": 0.0,
+   "zero_median": 18.94406392694064,
+   "zero_max": 64.32748538011695
+  },
+  "gad": {
+   "women": 19930,
+   "clusters": 674,
+   "interviewers": 102,
+   "R2_cluster": 0.13573586562975182,
+   "R2_cluster_interviewer": 0.2581282210626311,
+   "share_within_cluster_SS": 0.1416145256589426,
+   "F": 38.57663241548407,
+   "df1": 82,
+   "df2": 19174,
+   "dev_min": -2.414356417571551,
+   "dev_max": 6.28073997997856,
+   "zero_min": 0.0,
+   "zero_median": 20.140490940667206,
+   "zero_max": 66.25
+  }
+ },
+ "items": {
+  "n_items": 25,
+  "n_or_gt1": 23,
+  "sign_test_p": 1.9431114196777344e-05,
+  "total_items_MR": 1.0631378139055796,
+  "total_items_lo": 1.0266897474150047,
+  "total_items_hi": 1.1008798073631338
+ }
+}

@@ -1,0 +1,55 @@
+\begin{table}[ht]
+\caption{Sensitivity of the simulation to its assumptions (500 surveys per cell; same design as Table~\ref{tab:simulation}). (a) Proxy reliability: bias (pp) on each rung and the share of the rung-3 bias that rung 4 removes. (b) Artefact strength (bias, pp; scenarios 2--4 of Table~\ref{tab:simulation} with the strength varied). (c) A proxy that also counts real feeding breadth with loading $\delta$ (true effect +5 pp per 5 points through feeding breadth): mean estimates (pp) and rung 4 minus rung 3. (d) Mothers sorted to the visiting team's interviewers by a household factor that raises symptoms (1 point per SD) and lowers the outcome (4 pp per SD), with noise $\tau$ in the sorting (random: as in Table~\ref{tab:simulation}); no interviewer artefact; mean estimates (pp) and rung 3 minus rung 2.}
+\label{tab:simsens}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Setting & Scenario & Rung 1 & Rung 2 & Rung 3 & Rung 4 & Summary\\
+\midrule
+\multicolumn{7}{@{}l}{\textit{(a) Proxy reliability; summary = share of rung-3 bias removed}}\\
+0.25 & Reporting only (null) & 1.82 & 2.07 & 2.35 & 1.80 & 0.24 \\
+0.25 & True effect $-$5 + all artefacts & $-$0.65 & 1.61 & 3.10 & 2.43 & 0.22 \\
+0.50 & Reporting only (null) & 1.88 & 2.15 & 2.40 & 1.31 & 0.45 \\
+0.50 & True effect $-$5 + all artefacts & $-$0.65 & 1.45 & 3.01 & 1.64 & 0.46 \\
+0.75 & Reporting only (null) & 1.98 & 2.24 & 2.40 & 0.64 & 0.74 \\
+0.75 & True effect $-$5 + all artefacts & $-$0.63 & 1.51 & 2.93 & 0.72 & 0.76 \\
+0.90 & Reporting only (null) & 1.78 & 2.14 & 2.35 & 0.26 & 0.89 \\
+0.90 & True effect $-$5 + all artefacts & $-$0.70 & 1.46 & 2.92 & 0.25 & 0.92 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{(b) Artefact strength}}\\
+community $g_c$ = 0.03 & & $-$0.90 & $-$0.07 & $-$0.11 & $-$0.11 & \\
+community $g_c$ = 0.06 & & $-$1.80 & $-$0.08 & $-$0.08 & $-$0.07 & \\
+community $g_c$ = 0.12 & & $-$3.43 & 0.06 & 0.01 & 0.01 & \\
+interviewer $g_v$ = 0.03 & & $-$0.92 & $-$0.83 & 0.03 & 0.03 & \\
+interviewer $g_v$ = 0.06 & & $-$1.78 & $-$1.60 & 0.11 & 0.11 & \\
+interviewer $g_v$ = 0.12 & & $-$3.62 & $-$3.30 & 0.10 & 0.10 & \\
+reporting $g_r$ = 0.02 & & 0.82 & 0.91 & 1.02 & 0.49 & \\
+reporting $g_r$ = 0.04 & & 1.91 & 2.25 & 2.51 & 1.42 & \\
+reporting $g_r$ = 0.08 & & 3.69 & 4.20 & 4.72 & 2.53 & \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{(c) Proxy loading $\delta$ on real feeding; summary = rung 4 $-$ rung 3}}\\
+0.0 & True diet effect +5 & 4.35 & 4.45 & 4.99 & 4.99 & 0.00 \\
+0.0 & True diet effect +5 + reporting & 5.86 & 6.07 & 6.80 & 5.98 & $-$0.83 \\
+0.0 & Reporting only (null) & 1.89 & 2.21 & 2.49 & 1.37 & $-$1.12 \\
+0.3 & True diet effect +5 & 4.29 & 4.31 & 4.86 & 4.52 & $-$0.34 \\
+0.3 & True diet effect +5 + reporting & 5.81 & 6.07 & 6.82 & 4.65 & $-$2.18 \\
+0.3 & Reporting only (null) & 1.78 & 2.07 & 2.30 & 1.16 & $-$1.13 \\
+0.5 & True diet effect +5 & 4.40 & 4.49 & 5.01 & 3.99 & $-$1.01 \\
+0.5 & True diet effect +5 + reporting & 5.73 & 6.02 & 6.82 & 2.90 & $-$3.92 \\
+0.5 & Reporting only (null) & 1.82 & 2.11 & 2.38 & 1.24 & $-$1.14 \\
+0.7 & True diet effect +5 & 4.37 & 4.38 & 4.93 & 2.86 & $-$2.07 \\
+0.7 & True diet effect +5 + reporting & 5.80 & 6.06 & 6.87 & 0.42 & $-$6.44 \\
+0.7 & Reporting only (null) & 1.78 & 2.06 & 2.34 & 1.25 & $-$1.09 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{(d) Assignment of mothers to interviewers; summary = rung 3 $-$ rung 2}}\\
+random & Confounder only (null) & $-$1.97 & $-$2.23 & $-$2.51 & -- & $-$0.28 \\
+random & True effect $-$5 + confounder & $-$6.21 & $-$6.50 & $-$7.27 & -- & $-$0.77 \\
+sorted, noise $\tau$=2.0 & Confounder only (null) & $-$1.86 & $-$2.06 & $-$2.03 & -- & 0.03 \\
+sorted, noise $\tau$=2.0 & True effect $-$5 + confounder & $-$6.38 & $-$6.43 & $-$7.11 & -- & $-$0.68 \\
+sorted, noise $\tau$=1.0 & Confounder only (null) & $-$1.89 & $-$2.04 & $-$1.49 & -- & 0.56 \\
+sorted, noise $\tau$=1.0 & True effect $-$5 + confounder & $-$6.38 & $-$6.49 & $-$6.55 & -- & $-$0.06 \\
+sorted, noise $\tau$=0.0 & Confounder only (null) & $-$1.88 & $-$2.03 & $-$0.51 & -- & 1.52 \\
+sorted, noise $\tau$=0.0 & True effect $-$5 + confounder & $-$6.27 & $-$6.49 & $-$5.63 & -- & 0.86 \\
+\bottomrule
+\end{tabular}
+\end{table}

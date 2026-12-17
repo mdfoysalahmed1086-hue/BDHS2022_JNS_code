@@ -1,0 +1,19 @@
+{
+ "cluster_size_counts": {
+  "1": 69,
+  "2": 124,
+  "3": 125,
+  "4": 128,
+  "5": 94,
+  "6": 52,
+  "7": 39,
+  "8": 16,
+  "9": 11,
+  "10": 3
+ },
+ "phq_sd": 3.2673036677189717,
+ "interviewer_share_within_cluster": 0.1329538655321949,
+ "mdd_prevalence": 0.3751261901835813,
+ "teams": 20,
+ "interviewers_per_team": 5
+}

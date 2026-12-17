@@ -1,0 +1,190 @@
+Reproducibility check of this package — 2026-12-04 (America/New_York)
+======================================================================
+
+Machine: Linux x86-64, 2 CPU cores (Intel(R) Xeon(R) Processor @ 2.30GHz), 7 GB RAM
+Python 3.13.18; packages: numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, statsmodels 0.15.0, scikit-learn 1.9.1, pymc 6.4.0, pytensor 3.3.8, arviz 1.3.0, geopandas 1.2.0, matplotlib 3.11.2, pyreadstat 1.3.8
+
+Procedure. The package was copied twice (runs A and B) into empty folders. The DHS files (BDKR81FL.DTA,
+BDIR81FL.DTA, BDFW81FL.DTA, BDGE81FL/) and a GADM 4.x district GeoPackage were placed in data/ as data/README_DATA.md
+describes, and outputs/ was empty: no cached result of any kind. In each copy we ran, from code/:
+    python 00_prepare_district_boundaries.py
+    python run_all.py
+    python compare_outputs.py
+The two runs were executed at the same time on the same machine.
+
+1. Run log (run A; run B took about as long)
+--------------------------------------------
+2026-12-04 02:17  01_build_analysis_data_from_raw_DHS.py                  OK        7 s
+2026-12-04 02:28  02_replicate_manuscript_results.py                      OK      653 s
+2026-12-04 02:28  03_full_IYCF_indicator_panel.py                         OK        6 s
+2026-12-04 02:28  04_confounding_within_cluster_interviewer_sensitivity.py OK       17 s
+2026-12-04 02:28  05_measurement_reporting_and_mechanisms.py              OK        9 s
+2026-12-04 02:29  06_specification_curve_multiverse.py                    OK        8 s
+2026-12-04 02:50  07_spatial_BYM2_small_area_and_IFPRI.py                 OK     1292 s
+2026-12-04 02:51  08_manuscript_tables_and_figures.py                     OK       32 s
+2026-12-04 02:54  09_publication_figures_and_extra_inputs.py              OK      226 s
+2026-12-04 03:02  10_reviewer_requested_analyses.py                       OK      454 s
+2026-12-04 03:03  11_simulation_design_ladder.py                          OK       52 s
+2026-12-04 03:04  12_prediction_versus_estimation.py                      OK       75 s
+2026-12-04 03:04  13_reporting_inflation_bound.py                         OK        7 s
+2026-12-04 03:04  14_manuscript_numbers_and_tables.py                     OK        7 s
+2026-12-04 03:05  15_neurips_figures.py                                   OK       18 s
+
+2. Rerun against the manuscript (compare_outputs.py)
+----------------------------------------------------
+run A:
+  numbers: 2009 in the manuscript; 2009 identical; 0 differ by one unit in the last digit; 0 Monte Carlo quantities within tolerance; 0 differ; 0 missing
+  tables: all identical or within the tolerances above
+  exit code 0
+run B:
+  numbers: 2009 in the manuscript; 2009 identical; 0 differ by one unit in the last digit; 0 Monte Carlo quantities within tolerance; 0 differ; 0 missing
+  tables: all identical or within the tolerances above
+  exit code 0
+Figures: the six PDF figures written by notebook 15 render pixel-identical to manuscript/figures/.
+
+3. Run A against run B (every output file)
+------------------------------------------
+  125 output files identical, 1 differ, 0 only in the first run
+    differs: 02_dml_replication.csv
+  02_dml_replication.csv differs only in the last bit (largest difference 3.3e-16): scikit-learn's random forest
+  adds up the predictions of its trees in parallel threads, in no fixed order. Every printed value is identical.
+
+Note on the Bayesian models. PyMC runs the two chains of each BYM2 model one after the other (cores=1). A trial
+run with the chains in parallel (cores=2) did not reproduce its own draws from one run to the next. With sequential
+chains, both runs above give identical draws. Five of the six BYM2 fits used in the manuscript also give exactly the
+draws behind the earlier draft. The 4-nearest-neighbour fit came from a parallel run, so its summaries in the manuscript
+were replaced with the reproducible ones (Table S16; posterior OR 1.23, 95% credible interval 1.07 to 1.42).
+
+
+Revision check (December 2026)
+==============================
+
+4. Rerun on a second machine type (2026-12-08)
+----------------------------------------------
+Machine: the author's Apple-silicon Mac; Python 3.13.18 and the package versions in requirements.txt. The data/
+folder held the DHS files, district_boundaries.gpkg and the five included inputs; outputs/ was empty. From code/,
+notebook 00a (environment and data check) was run first, then `python run_all.py`:
+
+2026-12-08 00:50  01_build_analysis_data_from_raw_DHS.ipynb                  OK        7 s
+2026-12-08 00:56  02_replicate_manuscript_results.ipynb                      OK      315 s
+2026-12-08 00:56  03_full_IYCF_indicator_panel.ipynb                         OK        4 s
+2026-12-08 00:56  04_confounding_within_cluster_interviewer_sensitivity.ipynb OK        9 s
+2026-12-08 00:56  05_measurement_reporting_and_mechanisms.ipynb              OK        3 s
+2026-12-08 00:56  06_specification_curve_multiverse.ipynb                    OK        3 s
+2026-12-08 01:03  07_spatial_BYM2_small_area_and_IFPRI.ipynb                 OK      435 s
+2026-12-08 01:03  08_manuscript_tables_and_figures.ipynb                     OK       12 s
+2026-12-08 01:05  09_publication_figures_and_extra_inputs.ipynb              OK       88 s
+2026-12-08 01:08  10_reviewer_requested_analyses.ipynb                       OK      161 s
+2026-12-08 01:08  11_simulation_design_ladder.ipynb                          OK       29 s
+2026-12-08 01:08  12_prediction_versus_estimation.ipynb                      OK       21 s
+2026-12-08 01:08  13_reporting_inflation_bound.ipynb                         OK        2 s
+2026-12-08 01:08  14_manuscript_numbers_and_tables.ipynb                     OK        2 s
+2026-12-08 01:09  15_neurips_figures.ipynb                                   OK        6 s
+2026-12-08 01:09  16_revision_corrections_and_preexposure.ipynb              OK        2 s
+2026-12-08 01:10  17_ladder_rung_differences_bootstrap.ipynb                 OK       94 s
+2026-12-08 01:12  18_reporting_proxy_alternatives.ipynb                      OK      131 s
+2026-12-08 01:13  19_interviewer_assignment_balance.ipynb                    OK       14 s
+2026-12-08 01:14  20_simulation_sensitivity.ipynb                            OK       87 s
+
+compare_outputs.py on this run, against the manuscript as submitted on 4 December (2,009 numbers, 19 tables):
+  1,907 numbers identical; every number that does not come from the Bayesian models identical.
+  102 numbers from the BYM2 models (keys bym.*, ifpri.*, sae.*) differed by Monte Carlo error, because the Markov
+  chains on Apple silicon differ in the last bits from those on x86-64. 94 were within the old Monte Carlo
+  tolerance of 0.10; two district counts were reported as last-digit differences (sae.nabove 9 -> 8, sae.nbelow
+  5 -> 6); six exceeded the tolerance: bym.wt.ess 307 -> 408, sae.bandarban 28.7 -> 28.4 (interval 15.9 to 44.6 ->
+  15.8 to 42.8, three keys), sae.max 53.0 -> 53.3 and sae.min 26.3 -> 26.0. The script therefore ended with exit
+  code 1.
+  Tables: all identical except rows of tab_spatial (5) and tab_ifpri (12), which differed by Monte Carlo error only.
+The old tolerance (0.10 on every printed scale) was too tight for effective sample sizes and for district
+prevalences printed in percent. compare_outputs.py now sets the tolerance by quantity (relative 50% for effective
+sample sizes, 0.01 for R-hat, 2 districts for district counts, 2.0 percentage points for district prevalences, 0.10
+otherwise; see its docstring). With these tolerances the run above passes. The manuscript keeps the values of the
+x86-64 reference run (sections 1-3).
+
+5. Changes made for the revision, and how they were checked
+-----------------------------------------------------------
+* Notebooks 16-20 (new) wrote outputs/revision/ in the run above. Notebook 17 checks that its fast fixed-effects
+  estimator reproduces the rung estimates of the design ladder (largest difference 8.3e-14 pp); notebook 20 first
+  reproduces Table S24 (calibrated simulation) exactly.
+* Notebook 21 (new) turns outputs/revision/ into manuscript/numbers_revision.tex (1,138 numbers since 9 December) and six tables
+  (tab_rungdiff, tab_itemsets, tab_proxyalt, tab_balance, tab_preexposure, tab_simsens). It was run on the
+  outputs of the run above; manuscript/numbers_revision.tex and those six tables are its output, unedited.
+* Notebook 14 was changed after the run above. Two numbers change by design: phq.sd5 1.55 -> 1.53 and gad.sd5
+  1.68 -> 1.66 (5 points expressed in the weighted SD of the main sample, as the text now says, instead of the
+  unweighted SD among mothers of children aged 0-23 months). Five numbers were added (ext.n.main, ext.n.inf,
+  cut.n.main.phq5, spec.med5, spec.n5), and five tables were corrected in a caption or row label (tab_panel,
+  tab_reporting, tab_sensitivity, tab_cutoffs, tab_ridge). Notebook 14 was then rerun on the aggregate outputs of the run above.
+  The child-level file and the posterior draws were not part of that check, so the few results computed from them
+  (iv.percluster, iv.main.n, the BYM2 posterior summaries and tab_spatial) were not compared; every other number
+  and table was unchanged.
+* To confirm on your machine: from code/, run `python run_all.py` (or, if outputs/ already holds a full run,
+  `python run_all.py 14 21`) and then `python compare_outputs.py`. It compares 2,014 numbers in numbers.tex,
+  1,138 in numbers_revision.tex (1,113 before 9 December) and all 25 result tables, and should end with exit code 0.
+
+
+6. The final archive, run from scratch (2026-12-08, x86-64)
+------------------------------------------------------------
+Machine: Linux x86-64, 2 CPU cores (Intel Xeon @ 2.10GHz); Python 3.13.18 and the package versions in
+requirements.txt. BDHS_2022_Data_7440_final.zip was unpacked into an empty folder. The five restricted files
+(BDKR81FL.DTA, BDIR81FL.DTA, BDFW81FL.DTA, the BDGE81FL/ folder and district_boundaries.gpkg) were copied into
+data/, and nothing else was changed. From code/: 00a_check_environment_and_data.ipynb ("All inputs present."),
+then `python run_all.py`, then `python compare_outputs.py`.
+
+2026-12-08 16:12  01_build_analysis_data_from_raw_DHS.ipynb                  OK        7 s
+2026-12-08 16:24  02_replicate_manuscript_results.ipynb                      OK      706 s
+2026-12-08 16:24  03_full_IYCF_indicator_panel.ipynb                         OK        6 s
+2026-12-08 16:24  04_confounding_within_cluster_interviewer_sensitivity.ipynb OK       19 s
+2026-12-08 16:25  05_measurement_reporting_and_mechanisms.ipynb              OK        8 s
+2026-12-08 16:25  06_specification_curve_multiverse.ipynb                    OK        7 s
+2026-12-08 16:46  07_spatial_BYM2_small_area_and_IFPRI.ipynb                 OK     1282 s
+2026-12-08 16:47  08_manuscript_tables_and_figures.ipynb                     OK       35 s
+2026-12-08 16:51  09_publication_figures_and_extra_inputs.ipynb              OK      238 s
+2026-12-08 16:58  10_reviewer_requested_analyses.ipynb                       OK      446 s
+2026-12-08 16:59  11_simulation_design_ladder.ipynb                          OK       55 s
+2026-12-08 17:00  12_prediction_versus_estimation.ipynb                      OK       69 s
+2026-12-08 17:00  13_reporting_inflation_bound.ipynb                         OK        4 s
+2026-12-08 17:00  14_manuscript_numbers_and_tables.ipynb                     OK        4 s
+2026-12-08 17:01  15_neurips_figures.ipynb                                   OK       13 s
+2026-12-08 17:01  16_revision_corrections_and_preexposure.ipynb              OK        5 s
+2026-12-08 17:05  17_ladder_rung_differences_bootstrap.ipynb                 OK      271 s
+2026-12-08 17:12  18_reporting_proxy_alternatives.ipynb                      OK      386 s
+2026-12-08 17:12  19_interviewer_assignment_balance.ipynb                    OK       28 s
+2026-12-08 17:15  20_simulation_sensitivity.ipynb                            OK      154 s
+2026-12-08 17:15  21_revision_numbers_and_tables.ipynb                       OK        4 s
+
+compare_outputs.py: numbers.tex 2,014 of 2,014 identical; numbers_revision.tex 1,113 of 1,113 identical; all 25
+tables identical; exit code 0. The six figures of notebook 15 are pixel-identical to manuscript/figures/.
+
+First run on a new machine. The first run on this machine (same day, same package) had to compile the Bayesian
+models' C code (PyTensor), and in it the 11 summaries of the BYM2 model on the 4-nearest-neighbour graph differed by
+Monte Carlo error (OR 1.23 in both; interval 1.05-1.43 instead of 1.07-1.42). A second test with an empty compile
+cache (PYTENSOR_FLAGS=base_compiledir=<empty folder>) again changed those draws, while a rerun of notebook 10 with
+the compiled code reproduced the manuscript bit for bit. The other five Bayesian fits and every non-Bayesian
+result were identical in all runs. compare_outputs.py accepts the first-run difference within its Monte Carlo
+tolerance (exit code 0).
+
+Across machines. The outputs of notebooks 16-20 of this run and of the Apple-silicon run (section 4) differ by at
+most 3e-9; every printed number is identical.
+
+7. Final corrections, 9 December 2026
+-------------------------------------
+Two notebooks were changed and rerun from the saved outputs of the 8 December reference run (no microdata needed):
+* Notebook 14: the captions of Table S8 (tab_ladder) and Table S13 (tab_reporting) now define the reporting-volume
+  proxy exactly (the 10 recall items outside the eight MDD food groups; 5 for SwB, 8 for UFC; NON_MDD and
+  PROXY_ITEMS in notebook 08). numbers.tex: byte-identical (2,014 numbers).
+* Notebook 21: Benjamini-Hochberg adjustment of the bootstrap p-values of the 23 stepwise changes between rungs
+  (rung 2-1, 3-2, 4-3 of the eight bootstrapped associations); new keys rd.*.q, rd.nstep and rd.d21.minq; new file
+  outputs/revision/21_rung_differences_bh.csv; the Table S9 footnote is written from these q-values.
+  numbers_revision.tex: the 1,113 earlier numbers unchanged, 25 added (1,138).
+Command: python run_all.py 14 21, then python compare_outputs.py (exit code 0).
+
+8. Code deposit for the journal submission, 15 December 2026
+------------------------------------------------------------
+This log records how the code was verified before journal submission; folder and file names in sections 1-7 refer to
+the earlier layout (BDHS2022_revision_kit, manuscript/). For the deposit:
+* 15_neurips_figures.ipynb was renamed 15_manuscript_figures.ipynb; it now writes to outputs/figures/manuscript/ and
+  labels panels (a), (b), (c) as the journal requires. Nothing else in the figures changed (pixel-identical otherwise).
+* The printed reference values moved from manuscript/ to reference/ (numbers.tex, numbers_revision.tex, tables/);
+  compare_outputs.py reads them from there.
+* Check: python run_all.py 15 21, then python compare_outputs.py: numbers.tex 2,014 identical; numbers_revision.tex
+  1,138 identical; all tables identical; exit code 0.

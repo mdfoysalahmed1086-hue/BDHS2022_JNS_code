@@ -1,0 +1,6 @@
+numbers.tex: 2014 in the manuscript; 2014 identical; 0 differ by one unit in the last digit; 0 Monte Carlo quantities within tolerance; 0 differ; 0 missing
+numbers_revision.tex: 1138 in the manuscript; 1138 identical; 0 differ by one unit in the last digit; 0 Monte Carlo quantities within tolerance; 0 differ; 0 missing
+tables: all identical or within the tolerances above
+
+
+exit code 0

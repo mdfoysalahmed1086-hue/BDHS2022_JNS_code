@@ -1,0 +1,125 @@
+{
+ "flow_split": [
+  {
+   "sample": "0-5",
+   "with_scores": 902,
+   "not_currently_married": 1,
+   "married_missing_covariate": 0,
+   "partner_education_unknown": 2,
+   "analysed": 899
+  },
+  {
+   "sample": "6-23",
+   "with_scores": 2543,
+   "not_currently_married": 23,
+   "married_missing_covariate": 0,
+   "partner_education_unknown": 4,
+   "analysed": 2516
+  },
+  {
+   "sample": "12-23",
+   "with_scores": 1576,
+   "not_currently_married": 19,
+   "married_missing_covariate": 0,
+   "partner_education_unknown": 3,
+   "analysed": 1554
+  },
+  {
+   "sample": "0-23",
+   "with_scores": 3445,
+   "not_currently_married": 24,
+   "married_missing_covariate": 0,
+   "partner_education_unknown": 6,
+   "analysed": 3415
+  }
+ ],
+ "n_not_breastfed_623": 167,
+ "count_mean": 3.023100558730494,
+ "count_linear": {
+  "groups_per5": 0.07490902921093413,
+  "lo": -0.04673663492493996,
+  "hi": 0.19655469334680822,
+  "p": 0.2270090448642447
+ },
+ "count_mean_ratio": {
+  "ratio": 1.0234731953390934,
+  "lo": 0.9836996946170352,
+  "hi": 1.0648548406690481
+ },
+ "cutoff_equal_slopes": {
+  "F": 1.6370508318807466,
+  "df1": 5,
+  "df2": 611,
+  "p": 0.14811653734862779
+ },
+ "cutoff_common_OR": {
+  "OR": 1.075793240922978,
+  "lo": 0.9332194931500681,
+  "hi": 1.2401488671320091
+ },
+ "n_exactly3": 546,
+ "n_bf_exactly3": 513,
+ "season_items_or_gt1": 22,
+ "season_items": 25,
+ "season_sign_p": 0.00015652179718017578,
+ "season_total_items_MR": {
+  "ratio": 1.0641384751887564,
+  "lo": 1.0279992435395684,
+  "hi": 1.1015481786523948
+ },
+ "full_vs_conditional_se_ratio_range": [
+  0.9991814030742288,
+  1.0018510238798626
+ ],
+ "cbf_not_bf": 130,
+ "cbf_never": 25,
+ "cbf_stopped": 105,
+ "covspec_max_abs_logOR_change": 0.026712240129876164,
+ "age_interaction": {
+  "F": 0.06949884999996565,
+  "df1": 2,
+  "df2": 617,
+  "p": 0.9328685078676463
+ },
+ "phq_between_district_share_pct": 6.9893339337373845,
+ "spatialplus_max_removed_pct": 1.9080890780220128,
+ "ifpri_names_harmonised": 9,
+ "graph": {
+  "edges_used": 148,
+  "edges_queen": 148,
+  "added_vs_queen": [],
+  "in_queen_not_used": [],
+  "queen_components": 1,
+  "used_components": 1,
+  "isolated_in_queen": []
+ },
+ "bym2_knn": {
+  "edges": 156,
+  "scale": 0.48646745833265836,
+  "OR_per5": 1.227905170800206,
+  "lo": 1.0656412824964507,
+  "hi": 1.4220405706013755,
+  "sigma": 0.30711215300256606,
+  "phi": 0.39643300128321635,
+  "tau": 0.6338918562278063,
+  "max_rhat": 1.0089992846499722,
+  "min_ess": 398.1741004237984
+ },
+ "exposure_model_R2": {
+  "OLS in-sample": 0.02873170976146988,
+  "OLS held-out": 0.0009432559396996831,
+  "Elastic net held-out": 0.009634298362601545,
+  "Random forest held-out": 0.0014886317373806746
+ },
+ "speccurve_joint": {
+  "specifications": 216,
+  "n_used": 2516,
+  "median_estimate_pp_scale_mixed": 4.031498982201427,
+  "n_significant_positive": 102,
+  "bootstrap_draws": 300,
+  "p_median": 0.026578073089700997,
+  "p_n_significant": 0.0033222591362126247,
+  "null_n_significant_median": 0.0,
+  "null_n_significant_95pct": 8.250000000000057
+ }
+}

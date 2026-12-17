@@ -1,0 +1,39 @@
+{
+ "replications": 1000,
+ "clusters": 661,
+ "children": 2516,
+ "interviewers": 100,
+ "teams": 20,
+ "calibration_check": {
+  "sd_recorded": 3.2758819718222476,
+  "iv_share_within": 0.1480618515360034,
+  "interviewers_per_cluster": 2.66732223903177
+ },
+ "scenarios": {
+  "1 No artefact (null)": {},
+  "2 Community confounding (null)": {
+   "rho_c": 0.6,
+   "g_c": 0.06
+  },
+  "3 Interviewer artefact (null)": {
+   "rho_v": 0.6,
+   "g_v": 0.06
+  },
+  "4 Respondent reporting style (null)": {
+   "lam_r": 1.0,
+   "g_r": 0.04
+  },
+  "5 True effect, no artefact": {
+   "beta": -0.05
+  },
+  "6 True effect and all artefacts": {
+   "beta": -0.05,
+   "rho_c": 0.6,
+   "g_c": 0.06,
+   "rho_v": 0.6,
+   "g_v": 0.06,
+   "lam_r": 1.0,
+   "g_r": 0.04
+  }
+ }
+}

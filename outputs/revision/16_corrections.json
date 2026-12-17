@@ -1,0 +1,101 @@
+{
+ "cutoff_counts": {
+  "6-23": {
+   "children": 2516,
+   "PHQ-9 >= 5": 622,
+   "PHQ-9 >= 10": 104,
+   "GAD-7 >= 10": 92
+  },
+  "0-5": {
+   "children": 899,
+   "PHQ-9 >= 5": 213,
+   "PHQ-9 >= 10": 26,
+   "GAD-7 >= 10": 18
+  },
+  "12-23": {
+   "children": 1554,
+   "PHQ-9 >= 5": 384,
+   "PHQ-9 >= 10": 71,
+   "GAD-7 >= 10": 61
+  },
+  "0-23": {
+   "children": 3415,
+   "PHQ-9 >= 5": 835,
+   "PHQ-9 >= 10": 130,
+   "GAD-7 >= 10": 110
+  }
+ },
+ "tableS11_n": {
+  "0-5": {
+   "primary n": 899,
+   "same-n (complete extended covariates)": 895,
+   "dropped": 4
+  },
+  "6-23": {
+   "primary n": 2516,
+   "same-n (complete extended covariates)": 2500,
+   "dropped": 16
+  }
+ },
+ "scale": [
+  {
+   "score": "PHQ-9",
+   "reference SD (unweighted, mothers 0-23 m)": 3.2209229051,
+   "5 points in reference SDs (as printed)": 1.5523501019173773,
+   "weighted SD, main sample": 3.2673036677189717,
+   "5 points in main-sample SDs": 1.5303138332075172
+  },
+  {
+   "score": "GAD-7",
+   "reference SD (unweighted, mothers 0-23 m)": 2.9711621496,
+   "5 points in reference SDs (as printed)": 1.6828431934194965,
+   "weighted SD, main sample": 3.0143839199528006,
+   "5 points in main-sample SDs": 1.6587137314872256
+  }
+ ],
+ "simulation_calibration": {
+  "target share (all 19,930 women)": 0.1329538655321949,
+  "realized share in simulated surveys": 0.1480618515360034,
+  "realized SD": 3.2758819718222476,
+  "interviewers per cluster (simulated)": 2.66732223903177
+ },
+ "speccurve_medians": {
+  "PHQ \u226510": {
+   "n": 72,
+   "median_pp": 11.963,
+   "min_pp": 7.93,
+   "max_pp": 14.01,
+   "share_positive": 1.0
+  },
+  "PHQ \u22655": {
+   "n": 72,
+   "median_pp": 2.646,
+   "min_pp": 0.097,
+   "max_pp": 4.654,
+   "share_positive": 1.0
+  },
+  "PHQ-9 per 5 points (rescaled from per SD)": {
+   "n": 72,
+   "median_pp": 3.862,
+   "min_pp": 1.923,
+   "max_pp": 4.981,
+   "share_positive": 1.0
+  }
+ },
+ "ridge_reference": [
+  {
+   "model": "primary covariates (as Table 1)",
+   "OR per 5": 1.202604909232767,
+   "pp per 5": 3.8463026611341156,
+   "lo": 0.6758082595518543,
+   "hi": 7.0167970627163765
+  },
+  {
+   "model": "ridge covariate set: + residence, interview period, district",
+   "OR per 5": 1.2731127206324235,
+   "pp per 5": 4.781478550054374,
+   "lo": 1.610391466268704,
+   "hi": 7.952565633840044
+  }
+ ]
+}

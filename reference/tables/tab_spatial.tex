@@ -1,0 +1,28 @@
+\begin{table}[ht]
+\caption{Spatial models for MDD with PHQ-9 and the primary covariates. Top: BYM2 models; OR per 5 points with 95\% credible interval; $\sigma$, district standard deviation (logit scale); $\phi$, share of district variance that is spatially structured; $\tau$, standard deviation of the independent cluster effect; posterior medians with 95\% credible intervals; $\hat R$, maximum over parameters. Bottom: Spatial+ filtering of PHQ-9 with the first $k$ of the 63 non-constant Laplacian eigenvectors of the district graph (design-based logistic regression).}
+\label{tab:spatial}
+\centering\scriptsize\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Model & OR (95\% CrI) & $\sigma$ & $\phi$ & $\tau$ & $\hat R$\\
+\midrule
+Queen graph, no cluster effect & 1.21 (1.07 to 1.38) & 0.35 (0.23 to 0.51) & 0.62 (0.11 to 0.96) & -- & 1.008 \\
+Queen graph + cluster effect & 1.23 (1.06 to 1.42) & 0.31 (0.16 to 0.48) & 0.60 (0.09 to 0.96) & 0.62 (0.40 to 0.81) & 1.012 \\
+Queen + cluster, uniform mixing prior & 1.23 (1.06 to 1.43) & 0.32 (0.15 to 0.50) & 0.73 (0.18 to 0.99) & 0.62 (0.42 to 0.81) & 1.016 \\
+Queen + cluster, survey-weighted pseudo-likelihood & 1.27 (1.09 to 1.49) & 0.27 (0.05 to 0.46) & 0.59 (0.08 to 0.96) & 0.83 (0.65 to 1.00) & 1.010 \\
+4-nearest-neighbour graph + cluster effect & 1.23 (1.07 to 1.42) & 0.31 (0.12 to 0.49) & 0.37 (0.02 to 0.89) & 0.64 (0.40 to 0.84) & 1.009 \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$k$ & Share of eigenvectors (\%) & PHQ-9 variance removed (\%) & OR (95\% CI)\\
+\midrule
+0 & 0 & 0.00 & 1.20 (1.03 to 1.40) \\
+5 & 8 & 0.25 & 1.22 (1.05 to 1.42) \\
+10 & 16 & 0.87 & 1.22 (1.04 to 1.41) \\
+20 & 32 & 1.91 & 1.23 (1.06 to 1.44) \\
+\bottomrule
+\end{tabular}
+\end{table}

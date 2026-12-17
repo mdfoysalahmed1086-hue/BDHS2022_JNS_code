@@ -1,0 +1,18 @@
+.venv/
+# restricted inputs (DHS terms of use, GADM licence): never commit or share
+data/*.DTA
+data/*.dta
+data/*.ZIP
+data/*.zip
+data/BDGE81FL/
+data/*.gpkg
+# record-level outputs written by a run (derived from the DHS files): never commit or share
+outputs/*.parquet
+outputs/**/*.parquet
+outputs/09_interviewer_deviations.csv
+outputs/*.npz
+outputs/**/*.npz
+results_for_review.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
