@@ -3,7 +3,7 @@
   "upload_type": "software",
   "version": "1.0.0",
   "language": "eng",
-  "description": "Reproducible code for the manuscript \"Maternal depressive and anxiety symptoms and infant and young child feeding in Bangladesh: assessing community, interviewer and reporting explanations in the 2022 Demographic and Health Survey\" (submitted to the Journal of Nutritional Science). The archive contains every notebook from the raw DHS files to the last number in the paper, the shareable inputs, the aggregate outputs of a complete reference run, and the printed values of the paper for checking a rerun. The restricted DHS microdata, GPS files and GADM boundaries are not included; they can be requested from the DHS Program (https://dhsprogram.com) and GADM, and placed in data/ as described in the README.",
+  "description": "Reproducible code for the manuscript \"Maternal depressive and anxiety symptoms and infant and young child feeding in Bangladesh: assessing community, interviewer and reporting explanations in the 2022 Demographic and Health Survey\". The archive contains every notebook from the raw DHS files to the last number in the paper, the shareable inputs, the aggregate outputs of a complete reference run, and the printed values of the paper for checking a rerun. The restricted DHS microdata, GPS files and GADM boundaries are not included; they can be requested from the DHS Program (https://dhsprogram.com) and GADM, and placed in data/ as described in the README.",
   "creators": [
     {
       "name": "Ahmed, Md Foysal",
