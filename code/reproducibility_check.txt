@@ -188,3 +188,14 @@ the earlier layout (BDHS2022_revision_kit, manuscript/). For the deposit:
   compare_outputs.py reads them from there.
 * Check: python run_all.py 15 21, then python compare_outputs.py: numbers.tex 2,014 identical; numbers_revision.tex
   1,138 identical; all tables identical; exit code 0.
+
+9. Version 1.1.0, 27 December 2026
+----------------------------------
+Notebooks 22 to 26 were added for the survey-methodology manuscript and run on the outputs of the reference run (x86-64 Linux, 2 cores).
+Notebook 23 reproduces the intervals and p values of notebook 17 with its first 500 draws, and the rung estimates of notebook 08 in closed form (assertions in the notebook).
+No earlier file changed.
+2026-12-27 23:15  24_crossed_models.ipynb                                    OK     1059 s
+2026-12-27 23:16  23_changes_between_rungs.ipynb                             OK      667 s
+2026-12-27 23:19  22_interviewer_step_checks.ipynb                           OK      177 s
+2026-12-27 23:35  25_size_and_power.ipynb                                    OK     1148 s
+2026-12-27 23:37  26_design_ladder_numbers_tables_figures.ipynb              OK       10 s

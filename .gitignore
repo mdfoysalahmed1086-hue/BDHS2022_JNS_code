@@ -10,6 +10,7 @@ data/*.gpkg
 outputs/*.parquet
 outputs/**/*.parquet
 outputs/09_interviewer_deviations.csv
+# interviewer-level shifts of notebook 22 are in an .npz file, which is ignored below
 outputs/*.npz
 outputs/**/*.npz
 results_for_review.zip

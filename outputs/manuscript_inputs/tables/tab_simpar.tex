@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\caption{Settings of the simulated surveys. $\beta$: true effect (percentage points per 5 points of the true score); $\rho_c$, $\rho_v$: correlation of community conditions with the clusters' mean symptoms and of interviewers' shifts in the outcome with their shifts in the score; $g_c$, $g_v$, $g_r$: change in the outcome (percentage points) per standard deviation of the community condition, of the interviewer's shift in the outcome, and of the reporting tendency; $\lambda$: points of the score per standard deviation of the reporting tendency. In all settings, the recorded score has a standard deviation of 3.27 points, 10\% of the variance of the true score lies between clusters, interviewers account for 13.3\% of the within-cluster variance of the recorded score, the outcome has a prevalence of 37.5\% at the mean, and the proxy has a reliability of 0.5. Settings 7 and 8 were used for the tests only (Table~\ref{tab:power}).}
+\label{tab:simpar}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Setting & $\beta$ & $\rho_c$ & $g_c$ & $\rho_v$ & $g_v$ & $\lambda$ & $g_r$\\
+\midrule
+1 No artifact & 0 & -- & 0 & -- & 0 & 0 & 0 \\
+2 Community & 0 & 0.6 & 6 & -- & 0 & 0 & 0 \\
+3 Interviewer & 0 & -- & 0 & 0.6 & 6 & 0 & 0 \\
+4 Reporting & 0 & -- & 0 & -- & 0 & 1 & 4 \\
+5 True effect & $-$5 & -- & 0 & -- & 0 & 0 & 0 \\
+6 True effect and all artifacts & $-$5 & 0.6 & 6 & 0.6 & 6 & 1 & 4 \\
+7 Unrelated shifts in both variables & 0 & -- & 0 & 0 & 13 & 0 & 0 \\
+8 Shifts as estimated for meal frequency & 0 & -- & 0 & 0.43 & 13 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

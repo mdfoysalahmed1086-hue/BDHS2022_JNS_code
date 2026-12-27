@@ -1,0 +1,22 @@
+\begin{table}[ht]
+\caption{Percentage of simulated surveys in which each test rejects at the 5\% level (2{,}516 cases in 661 clusters, 20 teams of five interviewers). Closed form and check: 5{,}000 surveys per setting; bootstraps: 2{,}000 surveys (10{,}000 without artifacts), 499 replicates each. Mean step: average change from rung 2 to rung 3 (percentage points). Table~\ref{tab:simpar} gives the settings; 1--6 are the scenarios of Figure~\ref{fig:simulation}. In setting 7, interviewers shift both variables, but the two shifts are unrelated (SD of the outcome shift 13 percentage points): a test that takes interviewers as given should then reject more often than 5\%, a test about interviewers in general should not. Setting 8 has the shifts estimated for GAD-7 and meal frequency (slope $-$25 percentage points per 5 points, correlation $-$0.43).}
+\label{tab:power}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& Mean & Community & \multicolumn{4}{c}{Interviewer step} & Check with & Reporting\\
+\cmidrule(lr){4-7}
+& step & step & \multicolumn{2}{c}{Closed form} & \multicolumn{2}{c}{Bootstrap} & others & step\\
+Setting & & (clusters) & clusters & teams & clusters & teams & & (clusters)\\
+\midrule
+1 No artifact & 0.0 & 4.9 & 3.5 & 5.8 & 1.7 & 6.3 & 5.3 & 0.1 \\
+2 Community & 0.0 & 35.3 & 2.9 & 4.9 & 2.1 & 8.2 & 4.8 & 0.0 \\
+3 Interviewer & 1.7 & 5.7 & 52.3 & 48.7 & 41.8 & 53.5 & 70.7 & 0.0 \\
+4 Reporting & 0.3 & 5.8 & 4.4 & 6.2 & 2.3 & 7.8 & 5.0 & 61.0 \\
+5 True effect & $-$0.6 & 5.3 & 7.7 & 9.7 & 4.7 & 13.1 & 5.2 & 0.0 \\
+6 True effect and all artifacts & 1.5 & 50.4 & 43.2 & 40.5 & 35.7 & 48.4 & 72.4 & 82.7 \\
+7 Unrelated shifts in both variables & 0.0 & 5.3 & 10.2 & 4.9 & 7.5 & 7.1 & 5.2 & 0.0 \\
+8 Shifts as estimated for meal frequency & 2.7 & 6.4 & 79.3 & 65.3 & 75.9 & 71.0 & 83.6 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

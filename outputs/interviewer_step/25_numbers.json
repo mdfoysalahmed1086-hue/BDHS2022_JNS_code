@@ -1,0 +1,30 @@
+{
+ "replications": {
+  "closed": 5000,
+  "bootstrap": 2000,
+  "bootstrap_no_artifact": 10000,
+  "B": 499
+ },
+ "selection": {
+  "surveys": 10000,
+  "selected": 549,
+  "reject_community": 0.056466302367941715,
+  "reject_interviewer": 0.00546448087431694,
+  "r_pooled_community": -0.007546900608635464,
+  "r_pooled_interviewer": 0.011394558450873784
+ },
+ "many": {
+  "closed_clusters": {
+   "found": 0.4871666666666667,
+   "fdr": 0.022055555555555554
+  },
+  "closed_teams": {
+   "found": 0.171,
+   "fdr": 0.028444444444444442
+  },
+  "check": {
+   "found": 0.6261666666666666,
+   "fdr": 0.041166666666666664
+  }
+ }
+}

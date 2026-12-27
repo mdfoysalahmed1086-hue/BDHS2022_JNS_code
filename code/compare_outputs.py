@@ -5,7 +5,8 @@ Compares what the rerun wrote to outputs/manuscript_inputs/ with what the submit
 
     outputs/manuscript_inputs/numbers.tex           (notebook 14)  vs  reference/numbers.tex
     outputs/manuscript_inputs/numbers_revision.tex  (notebook 21)  vs  reference/numbers_revision.tex
-    outputs/manuscript_inputs/tables/*.tex          (14 and 21)    vs  reference/tables/*.tex
+    outputs/manuscript_inputs/numbers_step.tex      (notebook 26)  vs  reference/numbers_step.tex
+    outputs/manuscript_inputs/tables/*.tex          (14, 21, 26)   vs  reference/tables/*.tex
 
 Values are compared as printed, i.e. after rounding to the manuscript's precision.
 
@@ -25,7 +26,7 @@ Values are compared as printed, i.e. after rounding to the manuscript's precisio
                                                               rests on the tail of 2,000 draws; Bandarban, the
                                                               smallest district sample, moves most)
       odds ratios, correlations and model parameters         0.10
-  The bootstrap, permutation and simulation results of notebooks 16-21 use NumPy's seeded generator, which gives
+  The bootstrap, permutation and simulation results of notebooks 16-26 use NumPy's seeded generator, which gives
   the same draws on every platform, so they are compared as ordinary numbers.
 Exit code 0 when everything is identical or within these tolerances; 1 otherwise.
 """
@@ -85,9 +86,10 @@ def within_mc_row(a, b):
 
 
 bad_total = 0
-for name in ("numbers.tex", "numbers_revision.tex"):
+WRITER = {"numbers.tex": 14, "numbers_revision.tex": 21, "numbers_step.tex": 26}
+for name in WRITER:
     if not (NEW / name).exists():
-        print(f"{name}: MISSING in the rerun (run notebook {'14' if name == 'numbers.tex' else '21'})"); bad_total += 1; continue
+        print(f"{name}: MISSING in the rerun (run notebook {WRITER[name]})"); bad_total += 1; continue
     new, old = read_vals(NEW / name), read_vals(OLD / name)
     same, last, mc_ok, bad, missing = [], [], [], [], []
     for k, v in old.items():

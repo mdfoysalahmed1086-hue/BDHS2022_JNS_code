@@ -28,7 +28,8 @@ Nothing else needs to change: every notebook finds its inputs here through relat
 | `district_graph_audit.csv` | Index, DHS district code, polygon name and number of neighbours for each node of the graph. | 07, 09, 10 |
 | `district_crosswalk.csv` | GADM district ID (`GID_2`) and name, DHS district code (`sdist`) and graph index. Used by `code/00_prepare_district_boundaries.ipynb` to attach the DHS codes to the GADM polygons. | 00 |
 | `ifpri_overall_vulnerability_2024.csv` | IFPRI's overall food-and-nutrition vulnerability score for each of the 64 districts, transcribed from Ahmed et al. (2024), *Food Security and Nutrition in Bangladesh: Evidence-Based Strategies for Advancement*, IFPRI Report, October 2024: Appendix Table A7.2, district ranking by overall food-insecurity score, pp. 287–289 (variables defined in Table A7.1, p. 285; https://hdl.handle.net/10568/159466). | 07, 10 |
-| `simulation_calibration.json` | The aggregate calibration targets of the simulation: the distribution of cluster sizes, the SD of PHQ-9, the interviewer share of the within-cluster variance, the prevalence of minimum dietary diversity, and the number of teams and interviewers. Notebook 11 rewrites this file from the DHS data when they are present. Without the DHS data it uses the stored values, so the simulations (notebooks 11 and 20) run without any restricted file. | 11, 16, 20 |
+| `simulation_calibration.json` | The aggregate calibration targets of the simulation: the distribution of cluster sizes, the SD of PHQ-9, the interviewer share of the within-cluster variance, the prevalence of minimum dietary diversity, and the number of teams and interviewers. Notebook 11 rewrites this file from the DHS data when they are present. Without the DHS data it uses the stored values, so the simulations (notebooks 11, 20 and 25) run without any restricted file. | 11, 16, 20, 25, 26 |
+| `infant_cluster_sizes.json` | How many clusters have 1, 2, 3 and more sampled infants (counts only), for the simulation of the infant sample. Notebook 25 rewrites it when the DHS data are present. | 25 |
 
 ## Not included: download these before running
 
@@ -42,7 +43,7 @@ unzip them here:
 | Put here | From the DHS download | Contents |
 | --- | --- | --- |
 | `BDKR81FL.DTA` | `BDKR81DT.ZIP` | Children's recode (births in the 5 years before the survey) |
-| `BDIR81FL.DTA` | `BDIR81DT.ZIP` | Individual (women's) recode: PHQ-9 and GAD-7 items, interviewer ID (also read by notebook 19, the interviewer-assignment check) |
+| `BDIR81FL.DTA` | `BDIR81DT.ZIP` | Individual (women's) recode: PHQ-9 and GAD-7 items, interviewer ID (also read by notebooks 19 and 22 to 24, the interviewer checks) |
 | `BDFW81FL.DTA` | `BDFW81DT.ZIP` | Fieldworker survey (interviewer characteristics) |
 | `BDGE81FL/` (folder with `BDGE81FL.shp`, `.dbf`, `.shx`, `.prj`) | `BDGE81FL.ZIP` | Displaced GPS coordinates of the 674 survey clusters |
 
@@ -69,7 +70,7 @@ data/
   gadm41_BGD.gpkg  district_boundaries.gpkg            (the second one is written by 00_prepare_district_boundaries.ipynb;
                                                         if you already have district_boundaries.gpkg, gadm41_BGD.gpkg is not needed)
   district_adjacency.graph  district_graph_audit.csv  district_crosswalk.csv
-  ifpri_overall_vulnerability_2024.csv  simulation_calibration.json
+  ifpri_overall_vulnerability_2024.csv  simulation_calibration.json  infant_cluster_sizes.json
 ```
 
 The analysis writes child-level files (`analysis_children.parquet`, `survey_frame.parquet`) and a fieldworker-level

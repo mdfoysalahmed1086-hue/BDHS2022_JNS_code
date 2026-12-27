@@ -1,0 +1,7 @@
+interviewer_shifts,test,reject_5pct,reject_1pct,surveys
+normal,"Team-clustered standard error, t(19)",9.45,2.65,2000
+normal,Wild cluster bootstrap,3.5999999999999996,0.35000000000000003,2000
+normal,Permutation within teams,4.05,0.6,2000
+heavy-tailed (t with 3 df),"Team-clustered standard error, t(19)",9.2,2.65,2000
+heavy-tailed (t with 3 df),Wild cluster bootstrap,4.8,0.6,2000
+heavy-tailed (t with 3 df),Permutation within teams,4.3,0.44999999999999996,2000

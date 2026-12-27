@@ -1,10 +1,10 @@
 """Run the notebooks in order, saving each one with its outputs (so you can open it in VS Code afterwards).
 
 usage (from the code/ folder, with the .venv active):
-    python run_all.py                 # notebooks 01-21 (00 and 00a are run by hand once)
+    python run_all.py                 # notebooks 01-26 (00 and 00a are run by hand once)
     python run_all.py 08 14 15        # selected notebooks
-    python run_all.py --from 16       # 16 onwards (the revision notebooks)
-    python run_all.py 14 21           # only the two notebooks that write the manuscript's numbers and tables
+    python run_all.py --from 16       # 16 onwards (the revision and interviewer-step notebooks)
+    python run_all.py 14 21 26        # only the notebooks that write the manuscript's numbers and tables
 
 Every notebook runs on this Python (the .venv), through a private kernel definition, so another Jupyter
 installation on the machine cannot be picked up by mistake. The log goes to ../outputs/run_log.txt.

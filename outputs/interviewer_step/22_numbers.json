@@ -1,0 +1,192 @@
+{
+ "design": {
+  "women": 19930,
+  "clusters": 674,
+  "interviewers": 102,
+  "teams": 20,
+  "interviewers_per_cluster_mean": 4.853115727002967,
+  "interviewers_per_cluster_min": 3,
+  "clusters_per_interviewer_median": 33.0,
+  "women_per_interviewer": 161.61764705882354,
+  "teams_with_five": 18,
+  "teams_with_six": 2,
+  "interviewers_per_cluster_6-23": 2.655068078668684,
+  "clusters_with_two_interviewers_6-23": 555,
+  "interviewers_per_cluster_0-5": 1.595482546201232,
+  "clusters_with_two_interviewers_0-5": 226,
+  "interviewers_per_cluster_12-23": 2.0130932896890346,
+  "clusters_with_two_interviewers_12-23": 399,
+  "interviewers_per_cluster_0-23": 3.182634730538922,
+  "clusters_with_two_interviewers_0-23": 632
+ },
+ "division": {
+  "neighbor_pairs": 16188,
+  "changes_pct": 36.15641215715345,
+  "changes_random_pct": 81.62241166296022,
+  "changes_least_pct": 16.042747714356313
+ },
+ "shift_phq5": {
+  "sd_points": 1.3312158482757575,
+  "reliability": 0.9581052772102804,
+  "min_points": -2.672943428500509,
+  "max_points": 5.305306186146177
+ },
+ "shift_gad5": {
+  "sd_points": 1.327624273320285,
+  "reliability": 0.9626939861856655,
+  "min_points": -2.6871591448435024,
+  "max_points": 6.317628191537131
+ },
+ "other_women": {
+  "set_aside": 3445,
+  "used": 16485,
+  "outside_the_mothers_households": 15303
+ },
+ "prediction": {
+  "pairs_6_23": 14,
+  "r_slope_only_6_23": 0.8427121689575042,
+  "r_predicted_6_23": 0.9475406195057025,
+  "mean_abs_diff_6_23": 0.4996808696977237,
+  "r_slope_only_all": 0.8651271583808271,
+  "r_predicted_all": 0.8356641561119601,
+  "mean_abs_diff_all": 0.597955601298297
+ },
+ "neighbors_phq5": {
+  "pairs": 5853,
+  "slope": 0.9663318596245352,
+  "lo": 0.8263213957306306,
+  "hi": 1.1063423235184398
+ },
+ "neighbors_gad5": {
+  "pairs": 5853,
+  "slope": 0.9563726264839522,
+  "lo": 0.8587955837795523,
+  "hi": 1.053949669188352
+ },
+ "extreme": {
+  "shift_gad_points": 6.317628191537131,
+  "shift_phq_points": 5.305306186146177,
+  "children": 31,
+  "share_of_variation_pct": 40.88363856555834,
+  "phq5": {
+   "slope": -17.236456844148453,
+   "lo": -36.69048473474281,
+   "hi": 3.1240951491666626,
+   "p": 0.0952590474095259
+  },
+  "gad5": {
+   "slope": -29.796414154018784,
+   "lo": -49.35531761778664,
+   "hi": -10.26786305370582,
+   "p": 0.003749962500374996
+  }
+ },
+ "placebo": {
+  "children_6_23": 1214,
+  "children_under_5": 4090,
+  "women": 9322
+ },
+ "cross_fit": {
+  "splits": 1000,
+  "pairs": 14,
+  "mean_r": 0.4471507303807974,
+  "q10": 0.10375462408717638,
+  "q90": 0.7517220178173192,
+  "positive_pct": 94.3,
+  "same_half_mean_r": 0.7182128999387624,
+  "mmf_gad_both_pct": 99.4
+ },
+ "traits": {
+  "found": 102,
+  "women": 102,
+  "bangla": 102,
+  "other_survey_pct": 77.45098039215686
+ },
+ "length": {
+  "women": 17687,
+  "median": 33.0,
+  "phq5": {
+   "r": -0.2432128982649824,
+   "p": 0.0346
+  },
+  "gad5": {
+   "r": -0.2993796455506498,
+   "p": 0.0162
+  }
+ },
+ "referral": {
+  "phq9": {
+   "n5": 1646,
+   "n6": 1169,
+   "n7": 802,
+   "n8": 611,
+   "n9": 560,
+   "n10": 253,
+   "n11": 196,
+   "n12": 125,
+   "n13": 103,
+   "n14": 80,
+   "n15": 67,
+   "all_rarely": 184,
+   "all": {
+    "ratio9": 1.3830743335531968,
+    "p9": 2.57230688810182e-10,
+    "ratio10": 0.8790703323905001,
+    "p10": 0.06526997164404623,
+    "step": 0.6599740080207047,
+    "p_step": 3.6270764594464638e-09
+   },
+   "without_identical_answers": {
+    "ratio9": 0.9286356239571406,
+    "p9": 0.211077414488419,
+    "ratio10": 0.8790703323904994,
+    "p10": 0.06526997164521746,
+    "step": 0.85301441056567,
+    "p_step": 0.025721451421472894
+   }
+  },
+  "gad7": {
+   "n5": 1445,
+   "n6": 1222,
+   "n7": 957,
+   "n8": 524,
+   "n9": 319,
+   "n10": 219,
+   "n11": 185,
+   "n12": 130,
+   "n13": 73,
+   "n14": 81,
+   "n15": 66,
+   "all_rarely": 379,
+   "all": {
+    "ratio9": 0.7476137700065942,
+    "p9": 3.89699343893413e-06,
+    "ratio10": 0.7281341023357117,
+    "p10": 1.8705086881419676e-05,
+    "step": 0.802569634317187,
+    "p_step": 0.002724968785156845
+   },
+   "without_identical_answers": {
+    "ratio9": 0.9185422829639746,
+    "p9": 0.18468992048680233,
+    "ratio10": 0.890561583531963,
+    "p10": 0.12274618118859243,
+    "step": 0.9629699701204236,
+    "p_step": 0.6190213339466524
+   }
+  },
+  "self_harm_pct": 8.479678876066233,
+  "self_harm_min_pct": 0.45045045045045046,
+  "self_harm_max_pct": 49.2063492063492,
+  "self_harm_median_pct": 6.100261281608432
+ },
+ "zero_scores": {
+  "min_pct": 0.0,
+  "median_pct": 18.94406392694064,
+  "max_pct": 64.32748538011695,
+  "within_team_min_pp": -38.42283612445062,
+  "within_team_max_pp": 33.2002944702155,
+  "team_min_pct": 10.102899906454631,
+  "team_max_pct": 48.88663967611336
+ }
+}
