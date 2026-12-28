@@ -9,7 +9,7 @@ Reproducible code for two versions of one study by Md Foysal Ahmed, Nabil Ahmed 
 Version 1.1.0 adds notebooks 22 to 26 and changes no earlier file of results. One conclusion of the preprint no longer holds: with 20,000 instead of
 500 bootstrap replicates (notebook 23), the adjusted p values of the two interviewer steps for minimum meal frequency are 0.06, not 0.04. Licence: MIT for the code (`LICENSE`); CC BY 4.0 for the
 aggregate outputs and documentation. Cite as: Ahmed MF, Uthso NA, Moradi Rekabdarkolaee H (2026) Code and data for "Maternal depressive
-and anxiety symptoms and infant and young child feeding in Bangladesh". Zenodo. https://doi.org/10.5281/zenodo.25342144
+and anxiety symptoms and infant and young child feeding in Bangladesh". Zenodo. https://doi.org/10.5281/zenodo.25342143 (all versions; version 1.1.0: https://doi.org/10.5281/zenodo.25701086)
 (code: https://github.com/mdfoysalahmed1086-hue/BDHS2022_JNS_code)
 
 The archive contains every notebook from the raw DHS files to the last number in the paper, the inputs that may be
